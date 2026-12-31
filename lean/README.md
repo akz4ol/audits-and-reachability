@@ -22,4 +22,4 @@ Local verification used cached Mathlib artifacts with LEAN_PATH set. The previou
 
 ## Additional replay
 
-From the parent directory run python3 lean/replay.py and then, in a configured Mathlib environment, lean -j 3 Replay.lean. The generator puts the modules in check.sh order, hoists Mathlib imports, removes internal imports and closes file scopes. The original theorem bodies are preserved. Compare the printed dependencies with lean/replay.txt. Combined elaboration has a shared environment and does not test module isolation. Use check.sh for the modular check.
+From the parent directory run python3 lean/replay.py and then, in a configured Mathlib environment, lean -j 3 Replay.lean. The generator puts the modules in check.sh order, hoists Mathlib imports, removes internal imports and closes file scopes. The original theorem bodies are preserved. Compare all 75 dependency reports with lean/replay.txt. The 73 reports on the v1.0.0 tag precede the separate probability margin and recourse checks. Combined elaboration has a shared environment and does not test module isolation. Use check.sh for the modular check.

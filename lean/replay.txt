@@ -71,3 +71,5 @@
 'SpaceBound.transport' depends on axioms: [propext, choice, Quot.sound]
 'SpaceBound.labelled_lower' depends on axioms: [propext, choice, Quot.sound]
 'SpaceBound.decoder_bound' depends on axioms: [propext, choice, Quot.sound]
+'Audit.probability_gap' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Threshold.linear_changes' depends on axioms: [propext, Classical.choice, Quot.sound]
