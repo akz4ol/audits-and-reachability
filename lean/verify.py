@@ -12,10 +12,17 @@ reports = re.findall(r"^'([^']+)' depends on axioms: \[([^\]]*)\]", log, re.M)
 allowed = {"propext", "Classical.choice", "choice", "Quot.sound"}
 for declaration, deps in reports:
     assert set(deps.split(", ")) <= allowed, (declaration, deps)
+assert log.startswith("Lean (version 4.33.1,"), "unexpected Lean version"
+blocks = re.split(r"^Checking \w+$", log, flags=re.M)[1:]
 needed = 0
-for name in modules:
+for name, block in zip(modules, blocks, strict=True):
     source = (base / (name + ".lean")).read_text()
     assert not re.search(r"\b(sorry|admit|axiom|native_decide|unsafe)\b", source), name
-    needed += source.count("#print axioms ")
+    printed = re.findall(r"^#print axioms (\S+)", source, re.M)
+    actual = re.findall(r"^'([^']+)' depends on axioms:", block, re.M)
+    assert len(printed) == len(actual), name
+    for requested, full in zip(printed, actual):
+        assert full == requested or full.endswith("." + requested), (name, requested, full)
+    needed += len(printed)
 assert len(reports) == needed, "missing dependency reports"
 print(f"{len(modules)} modules and {len(reports)} dependency reports passed.")

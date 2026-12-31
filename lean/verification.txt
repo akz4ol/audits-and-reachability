@@ -131,3 +131,44 @@ Checking Storage
 Checking Margins
 'Audit.probability_gap' depends on axioms: [propext, Classical.choice, Quot.sound]
 'Threshold.linear_changes' depends on axioms: [propext, Classical.choice, Quot.sound]
+Checking Sorted
+'Audit.take_spec' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Audit.sorted_prefix' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Audit.choose_prefix' depends on axioms: [propext, Classical.choice, Quot.sound]
+Checking AllocationGrid
+'Audit.prefix_model' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Audit.concrete_grid' depends on axioms: [propext, Classical.choice, Quot.sound]
+Checking SharpCounts
+'Audit.sharp_counts' depends on axioms: [propext, Classical.choice, Quot.sound]
+Checking FixedSource
+'SpaceBound.fixed_source' depends on axioms: [propext, choice, Quot.sound]
+Checking ForcedEdges
+'SpaceBound.forced_arcs' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SpaceBound.extremal_parameters' depends on axioms: [propext, Classical.choice, Quot.sound]
+Checking OracleIndex
+'Oracle.intervals' depends on axioms: [propext, choice, Quot.sound]
+'Oracle.index_correct' depends on axioms: [propext, choice, Quot.sound]
+Checking Farthest
+'CutBound.binary_cut' depends on axioms: [propext, Classical.choice, Quot.sound]
+Checking Static
+'CutBound.edge_witness' depends on axioms: [propext, choice, Quot.sound]
+'CutBound.lift_path' depends on axioms: [propext, choice, Quot.sound]
+'CutBound.static_preserver' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CutBound.simultaneous' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CutBound.full_decoder' depends on axioms: [propext, Classical.choice, Quot.sound]
+Checking NoFailure
+'SpaceBound.no_failure' depends on axioms: [propext, Classical.choice, Quot.sound]
+Checking Exposure
+'Audit.exact_candidate' depends on axioms: [propext, Classical.choice, Quot.sound]
+Checking Probes
+'Oracle.five_reads' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Oracle.star_lower' depends on axioms: [propext, Classical.choice, Quot.sound]
+Checking ExpiryUpper
+'SpaceBound.expiry_upper' depends on axioms: [propext, choice, Quot.sound]
+Checking Composition
+'ParamCost.transfer' depends on axioms: [propext, Quot.sound]
+Checking EdgeLower
+'SpaceBound.edge_lower' depends on axioms: [propext, choice, Quot.sound]
+Checking GraphGap
+'Audit.graph_gap' depends on axioms: [propext, choice, Quot.sound]
+'Audit.estimate_decides' depends on axioms: [propext, choice, Quot.sound]

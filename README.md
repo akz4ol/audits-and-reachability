@@ -16,7 +16,7 @@ With Lean 4.33.1 and the pinned Mathlib dependencies installed, run these comman
     lake env bash check.sh > rebuild.txt 2>&1
     python3 verify.py rebuild.txt
 
-The archived 56 Lean files produced 73 axiom reports. The current branch adds two follow-up bounds in Margins.lean, bringing the total to 57 files and 75 reports. See the [post-release checks](VERIFICATION.md#post-release-proof-checks). The modular transcript combines staged builds. A separate combined compilation of all 57 files matched all 75 reports. Neither check establishes all statements in the manuscripts. The bit-cost and W[1] arguments in the first paper and the cited static sparsification theorem and data structure cost model in the second are among the paper arguments.
+**Proof development only.** The archived v1.0.0 release has 56 modules and 73 dependency reports. This branch has 72 modules and 101 reports. The modular rebuild and independent combined replay agree. See the [verification audit](VERIFICATION.md) for the hypotheses and outstanding work. In particular, the first paper still needs machine-level complexity proofs and the second has a five-probe specification without a verified word RAM implementation. The DOI links and citation metadata describe the archived release.
 
 ## Reproduce the experiments
 
