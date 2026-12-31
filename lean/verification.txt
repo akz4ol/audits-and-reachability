@@ -1,0 +1,130 @@
+Lean (version 4.33.1, arm64-apple-darwin24.6.0, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)
+Checking Imports
+Checking Audit
+'Audit.sample_identity' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Audit.normalize' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Audit.tails' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Audit.integer_gap' depends on axioms: [propext, Classical.choice, Quot.sound]
+Checking Cancellation
+'Audit.corrected' depends on axioms: [propext, Classical.choice, Quot.sound]
+Checking Grid
+'Audit.grid_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+Checking Product
+'Audit.product_certificate' depends on axioms: [propext, Classical.choice, Quot.sound]
+Checking GridSearch
+'Audit.search_certificate' depends on axioms: [propext, Classical.choice, Quot.sound]
+Checking Threshold
+'Threshold.capacity' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Threshold.recourse' depends on axioms: [propext, Classical.choice, Quot.sound]
+Checking Recourse
+'Threshold.sequence_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+Checking Dominator
+'Oracle.disconnected' depends on axioms: [propext, Classical.choice, Quot.sound]
+Checking Information
+Checking Dyadic
+Checking Randomized
+'SpaceBound.positions' depends on axioms: [propext, choice, Quot.sound]
+'SpaceBound.optional' depends on axioms: [propext, choice, Quot.sound]
+Checking Selector
+'SpaceBound.treePositions' depends on axioms: [propext, choice, Quot.sound]
+'SpaceBound.treeOptional' depends on axioms: [propext, choice, Quot.sound]
+Checking Rows
+Checking Constants
+Checking Allocation
+Checking Separation
+Checking Reduction
+'Audit.reduction' depends on axioms: [propext, Classical.choice, Quot.sound]
+Checking Binomial
+'Audit.hypergeom' depends on axioms: [propext, Classical.choice, Quot.sound]
+Checking Padding
+'Audit.subset_to_risk' depends on axioms: [propext, Classical.choice, Quot.sound]
+Checking Rounding
+'Audit.rounding' depends on axioms: [propext, Classical.choice, Quot.sound]
+Checking Transfer
+'Audit.transfer' depends on axioms: [propext, Classical.choice, Quot.sound]
+Checking Caps
+'Audit.label_gap' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Audit.cap_yes' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Audit.cap_no' depends on axioms: [propext, Classical.choice, Quot.sound]
+Checking Matching
+'Audit.geometry' depends on axioms: [propext, Classical.choice, Quot.sound]
+Checking Polygon
+'Audit.polygon_support' depends on axioms: [propext, Classical.choice, Quot.sound]
+Checking Planar
+'Audit.plane_sum' depends on axioms: [propext, Classical.choice, Quot.sound]
+Checking Certified
+'Audit.certified_reduction' depends on axioms: [propext, Classical.choice, Quot.sound]
+Checking Graph
+'SpaceBound.graph_cut' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SpaceBound.budget' depends on axioms: [propext, Classical.choice, Quot.sound]
+Checking GraphSpace
+'SpaceBound.position_space' depends on axioms: [propext, choice, Quot.sound]
+'SpaceBound.optional_space' depends on axioms: [propext, choice, Quot.sound]
+Checking Population
+'SpaceBound.vertex_count' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SpaceBound.endpoints' depends on axioms: [propext, Classical.choice, Quot.sound]
+Checking Exact
+'SpaceBound.exact_space' depends on axioms: [propext, Classical.choice, Quot.sound]
+Checking Tapes
+Checking General
+'SpaceBound.position_tapes' depends on axioms: [propext, choice, Quot.sound]
+'SpaceBound.optional_tapes' depends on axioms: [propext, choice, Quot.sound]
+Checking Growth
+'SpaceBound.scale' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SpaceBound.rate_pos' depends on axioms: [propext, Classical.choice, Quot.sound]
+Checking Asymptotic
+'SpaceBound.asymptotic_lower' depends on axioms: [propext, choice, Quot.sound]
+'SpaceBound.upper_records' depends on axioms: [propext, choice, Quot.sound]
+Checking HalfEdges
+'Audit.attain_label' depends on axioms: [propext, Classical.choice, Quot.sound]
+Checking Layout
+Checking Realize
+'Audit.realize' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Audit.vertex_subset' depends on axioms: [propext, Classical.choice, Quot.sound]
+Checking Labels
+'Audit.label_strict' depends on axioms: [propext, Classical.choice, Quot.sound]
+Checking Colored
+'Audit.matching' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Audit.misaligned' depends on axioms: [propext, Classical.choice, Quot.sound]
+Checking Parameters
+'Audit.precision_ok' depends on axioms: [propext, Classical.choice, Quot.sound]
+Checking Magnitude
+Checking Clique
+'Audit.clique_to_audit' depends on axioms: [propext, choice, Quot.sound]
+'Audit.plan_count' depends on axioms: [propext, choice, Quot.sound]
+Checking Valid
+'Audit.valid_counts' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Audit.legal_beta' depends on axioms: [propext, Classical.choice, Quot.sound]
+Checking Concrete
+'Audit.construct_ok' depends on axioms: [propext, choice, Quot.sound]
+Checking Hardness
+'Audit.multicolored' depends on axioms: [propext, choice, Quot.sound]
+'Audit.graph_reduction' depends on axioms: [propext, choice, Quot.sound]
+Checking Size
+'Audit.population_size' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Audit.polynomial_size' depends on axioms: [propext]
+Checking Union
+'SpaceBound.nested_union' depends on axioms: [propext, choice, Quot.sound]
+'SpaceBound.block_weight' depends on axioms: [propext, choice, Quot.sound]
+'SpaceBound.optional_weight' depends on axioms: [propext, choice, Quot.sound]
+Checking Tables
+'Audit.bounded_reduction' depends on axioms: [propext, choice, Quot.sound]
+'Audit.common_parameters' depends on axioms: [propext, choice, Quot.sound]
+Checking Greedy
+'Audit.greedy_grid' depends on axioms: [propext, Classical.choice, Quot.sound]
+Checking Rational
+'Audit.Code.table_correct' depends on axioms: [propext, Classical.choice, Quot.sound]
+Checking Emit
+'Audit.Code.threshold_correct' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Audit.Code.entry_correct' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Audit.Code.beta_correct' depends on axioms: [propext, Classical.choice, Quot.sound]
+Checking Sharp
+'Audit.grid_miss' depends on axioms: [propext, Classical.choice, Quot.sound]
+Checking Compile
+'Audit.Code.rational_reduction' depends on axioms: [propext, choice, Quot.sound]
+'Audit.Code.resources' depends on axioms: [propext, choice, Quot.sound]
+Checking LabelsTransfer
+'SpaceBound.transport' depends on axioms: [propext, choice, Quot.sound]
+'SpaceBound.labelled_lower' depends on axioms: [propext, choice, Quot.sound]
+Checking Storage
+'SpaceBound.decoder_bound' depends on axioms: [propext, choice, Quot.sound]

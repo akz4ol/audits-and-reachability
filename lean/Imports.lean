@@ -1,0 +1,16 @@
+import Mathlib.Data.Fintype.Powerset
+import Mathlib.Data.Fintype.Pi
+import Mathlib.Data.Fintype.Card
+import Mathlib.Data.Finset.Card
+import Mathlib.Algebra.BigOperators.Group.Finset.Basic
+import Mathlib.Tactic.Linarith
+import Mathlib.Tactic.Ring
+import Mathlib.Tactic.FieldSimp
+import Mathlib.Tactic.Positivity
+import Mathlib.Data.Real.Basic
+import Mathlib.Data.Finset.Sort
+import Mathlib.Data.Fintype.Prod
+import Mathlib.Data.Finset.Prod
+import Mathlib.Algebra.Order.BigOperators.Group.Finset
+import Mathlib.Data.Nat.Choose.Basic
+import Mathlib.Tactic.NormNum

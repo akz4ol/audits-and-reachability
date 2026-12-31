@@ -1,0 +1,14 @@
+cff-version: 1.2.0
+message: "Cite this software archive and the relevant paper listed in the README."
+type: software
+title: "Stratified audits and threshold reachability — Lean 4 proofs and experiments"
+authors:
+  - family-names: Kumar
+    given-names: Anup
+    affiliation: Independent Researcher
+    orcid: "https://orcid.org/0009-0006-0409-2784"
+version: "1.0.0"
+date-released: 2026-12-31
+license: Apache-2.0
+doi: "10.5281/zenodo.25839660"
+repository-code: "https://github.com/akz4ol/audits-and-reachability"
